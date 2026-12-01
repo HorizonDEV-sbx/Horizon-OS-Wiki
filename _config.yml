@@ -1,0 +1,41 @@
+title: Horizon OS Wiki
+description: Guida, app e sviluppo di Horizon OS, la distribuzione Linux per il gaming basata su Ubuntu 26.04 LTS
+lang: it
+url: https://horizondev-sbx.github.io
+baseurl: /Horizon-OS-Wiki
+
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+
+color_scheme: horizon
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Torna su"
+
+# Screenshot: presi dal sito di Horizon OS (un'unica copia, nella repo principale)
+shots: https://horizondev-sbx.github.io/Horizon-OS/screenshots
+repo: https://github.com/HorizonDEV-sbx/Horizon-OS
+
+aux_links:
+  "Scarica":
+    - "https://github.com/HorizonDEV-sbx/Horizon-OS/releases/latest"
+  "Codice":
+    - "https://github.com/HorizonDEV-sbx/Horizon-OS"
+  "Sito":
+    - "https://horizondev-sbx.github.io/Horizon-OS/"
+aux_links_new_tab: false
+
+gh_edit_link: true
+gh_edit_link_text: "Modifica questa pagina su GitHub"
+gh_edit_repository: "https://github.com/HorizonDEV-sbx/Horizon-OS-Wiki"
+gh_edit_branch: "main"
+gh_edit_view_mode: "edit"
+
+footer_content: "Horizon OS è software libero (GPL-3.0). Non è affiliata a Canonical né a KDE. Ubuntu è un marchio di Canonical Ltd."
+
+exclude:
+  - README.md
+  - LICENSE
