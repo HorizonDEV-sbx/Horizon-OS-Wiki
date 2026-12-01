@@ -34,8 +34,16 @@ gh_edit_repository: "https://github.com/HorizonDEV-sbx/Horizon-OS-Wiki"
 gh_edit_branch: "main"
 gh_edit_view_mode: "edit"
 
-footer_content: "Horizon OS è software libero (GPL-3.0). Non è affiliata a Canonical né a KDE. Ubuntu è un marchio di Canonical Ltd."
 
 exclude:
   - README.md
   - LICENSE
+
+callouts_level: loud
+callouts:
+  warning:
+    title: Attenzione
+    color: red
+  note:
+    title: Nota
+    color: purple
