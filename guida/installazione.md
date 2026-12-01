@@ -37,8 +37,8 @@ il risultato con il contenuto del file `.sha256`.
 ## 3. Scrivi la chiavetta USB
 
 Usa un programma che scriva l'immagine così com'è, per esempio **balenaEtcher** (Windows, macOS,
-Linux), **Rufus** in modalità "DD" (Windows) o **Impression** (Linux). Non copiare la ISO come file:
-la chiavetta non si avvierebbe.
+Linux) o **Rufus** in modalità "DD" (Windows). In alternativa, con **Ventoy** basta copiare la ISO
+sulla chiavetta. Senza Ventoy, copiare la ISO come un normale file non basta: la chiavetta non si avvierebbe.
 
 ## 4. Avvia dalla chiavetta
 
